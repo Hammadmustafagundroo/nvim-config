@@ -18,6 +18,7 @@ nvim/
 ├── init.lua
 ├── README.md
 ├── .gitignore
+├── lazy-lock.json
 └── lua/
     ├── config/
     │   ├── options.lua
@@ -33,19 +34,25 @@ nvim/
 
 ## Installation
 
-Backup your existing configuration:
+If `~/.config/nvim` already exists and you want to keep it, back it up first:
 
 mv ~/.config/nvim ~/.config/nvim.backup
 
 Clone the repository:
 
-git clone <your-repository-url> ~/.config/nvim
+git clone https://github.com/Hammadmustafagundroo/nvim-config.git ~/.config/nvim
 
 Start Neovim:
 
 nvim
 
-Plugins will be installed automatically by lazy.nvim.
+Plugins will be installed automatically by lazy.nvim. Updates are manual: run `:Lazy update` when you want them.
+
+Install the Treesitter parsers you use:
+
+```vim
+:TSInstall c cpp java javascript lua python
+```
 
 ## Philosophy
 
@@ -57,8 +64,10 @@ No LSP, autocomplete, AI suggestions, or automatic code assistance.
 
 - Neovim 0.12+
 - Git
-- Tree-sitter CLI
-- ripgrep
+- Tree-sitter CLI (`brew install tree-sitter-cli`)
+- A C compiler and `make` (for Tree-sitter parser builds)
+- ripgrep (required for Telescope live grep)
+- `fd` (optional; Telescope prefers ripgrep)
 
 ## License
 
