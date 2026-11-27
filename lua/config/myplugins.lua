@@ -35,7 +35,8 @@ require("lazy").setup({
         colorscheme = { "habamax" },
     },
 
+    -- Plugin versions are pinned by lazy-lock.json; update manually with :Lazy update.
     checker = {
-        enabled = true,
+        enabled = false,
     },
 })
