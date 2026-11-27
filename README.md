@@ -53,8 +53,8 @@ such as `xclip` or `wl-clipboard` for the `unnamedplus` clipboard setting.
    :TSInstall c cpp java javascript lua python
    ```
 
-Plugin updates are manual. Run `:Lazy update` when you want them, then commit
-the updated `lazy-lock.json`.
+Plugin updates are manual. Follow the update workflow in
+[`docs/KEYMAPS.md`](docs/KEYMAPS.md) and commit the updated `lazy-lock.json`.
 
 ## Project Structure
 
@@ -65,6 +65,8 @@ nvim/
 ├── README.md
 ├── LICENSE
 ├── .gitignore
+├── docs/
+│   └── KEYMAPS.md
 └── lua/
     ├── config/
     │   ├── options.lua
@@ -99,56 +101,11 @@ to scan than nested categories.
 | `lua/plugins/treesitter.lua` | Treesitter parser setup and highlighting. |
 | `lua/plugins/toggleterm.lua` | Floating terminal. |
 
-## Keymaps
+## Documentation
 
-Leader is `Space`; local leader is `\`.
-
-### General
-
-| Key | Action |
-| --- | --- |
-| `<leader>w` | Save file |
-| `<leader>q` | Quit |
-| `<Esc>` | Clear search highlight |
-
-### Files and Search
-
-| Key | Action |
-| --- | --- |
-| `<leader>e` | Open Oil file explorer |
-| `<leader>ff` | Find files |
-| `<leader>fg` | Live grep |
-| `<leader>fb` | Find open buffers |
-| `<leader>fh` | Search help tags |
-
-### Buffers
-
-| Key | Action |
-| --- | --- |
-| `<leader>bn` | Next buffer |
-| `<leader>bp` | Previous buffer |
-| `<leader>bd` | Delete current buffer |
-
-### Windows
-
-| Key | Action |
-| --- | --- |
-| `<C-h>` | Move to left window |
-| `<C-j>` | Move to lower window |
-| `<C-k>` | Move to upper window |
-| `<C-l>` | Move to right window |
-| `<C-Up>` | Increase window height |
-| `<C-Down>` | Decrease window height |
-| `<C-Left>` | Decrease window width |
-| `<C-Right>` | Increase window width |
-
-### Terminal
-
-| Key | Action |
-| --- | --- |
-| `<leader>t` | Toggle floating terminal |
-
-To leave terminal mode, press `<C-\><C-n>`.
+See [`docs/KEYMAPS.md`](docs/KEYMAPS.md) for the complete keymap and command
+reference, including troubleshooting notes. Keep that file updated whenever a
+mapping or command workflow changes.
 
 ## Design Principles
 
@@ -161,23 +118,10 @@ To leave terminal mode, press `<C-\><C-n>`.
 
 ## Maintenance
 
-- Open the plugin manager with `:Lazy`.
-- Update plugins deliberately with `:Lazy update`, then commit `lazy-lock.json`.
-- Check editor health with `:checkhealth`.
-- Check Treesitter parsers with `:checkhealth nvim-treesitter`.
-- Install or update parsers with `:TSInstall <language>` or `:TSUpdate`.
-
-Automatic plugin updates are disabled so that the committed lockfile remains
-the source of truth.
-
-## Troubleshooting
-
-- **`tree-sitter` not found:** install the CLI with
-  `brew install tree-sitter-cli`.
-- **No highlighting for a language:** install its parser with
-  `:TSInstall <language>`.
-- **`fd` not found warning:** harmless when ripgrep is installed; Telescope
-  uses ripgrep first.
+Plugin versions are pinned in `lazy-lock.json`, and automatic updates are
+disabled so the committed lockfile remains the source of truth. Update
+deliberately and commit the lockfile afterward. The relevant commands are
+listed in [`docs/KEYMAPS.md`](docs/KEYMAPS.md).
 
 ## License
 
