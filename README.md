@@ -10,7 +10,6 @@ IDE.
 - Kanagawa Dragon color scheme
 - nvim-tree persistent file explorer
 - bufferline buffer tabs
-- Oil.nvim file explorer
 - Telescope fuzzy finder and live grep
 - Treesitter syntax parsing and highlighting
 - ToggleTerm floating terminal
@@ -79,7 +78,6 @@ nvim/
         ├── bufferline.lua
         ├── colorscheme.lua
         ├── filetree.lua
-        ├── oil.lua
         ├── telescope.lua
         ├── treesitter.lua
         └── toggleterm.lua
@@ -102,7 +100,6 @@ to scan than nested categories.
 | `lua/plugins/bufferline.lua` | Buffer tabs with a file-explorer offset. |
 | `lua/plugins/colorscheme.lua` | Kanagawa Dragon theme. |
 | `lua/plugins/filetree.lua` | nvim-tree persistent file explorer. |
-| `lua/plugins/oil.lua` | Oil.nvim file explorer with devicons. |
 | `lua/plugins/telescope.lua` | Telescope with plenary.nvim. |
 | `lua/plugins/treesitter.lua` | Treesitter parser setup and highlighting. |
 | `lua/plugins/toggleterm.lua` | Floating terminal. |
