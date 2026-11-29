@@ -35,6 +35,9 @@ All keymaps are normal-mode mappings unless noted otherwise.
 | `<leader>bp` | Switch to the previous buffer. |
 | `<leader>bd` | Delete the current buffer. |
 
+Bufferline displays the same buffers as tabs; the mappings above continue to
+work with the tab bar.
+
 ### Windows
 
 | Key | Comment |
@@ -82,6 +85,21 @@ All keymaps are normal-mode mappings unless noted otherwise.
 | `:Lazy clean` | Remove plugins that are no longer in the configuration. |
 | `:Lazy health` | Run lazy.nvim's health check. |
 | `:Lazy log` | Show the lazy.nvim log. |
+
+### Buffer Tabs (bufferline)
+
+| Command | Comment |
+| --- | --- |
+| `:BufferLineCycleNext` | Switch to the next buffer tab. |
+| `:BufferLineCyclePrev` | Switch to the previous buffer tab. |
+| `:BufferLinePick` | Pick a buffer tab by letter. |
+| `:BufferLinePickClose` | Pick a buffer tab to close. |
+| `:BufferLineCloseOthers` | Close all other buffer tabs. |
+| `:BufferLineCloseLeft` | Close all buffer tabs to the left. |
+| `:BufferLineCloseRight` | Close all buffer tabs to the right. |
+| `:BufferLineMoveNext` | Move the current buffer tab right. |
+| `:BufferLineMovePrev` | Move the current buffer tab left. |
+| `:BufferLineTogglePin` | Pin or unpin the current buffer tab. |
 
 ### File Explorer (nvim-tree)
 
