@@ -21,7 +21,7 @@ All keymaps are normal-mode mappings unless noted otherwise.
 
 | Key | Comment |
 | --- | --- |
-| `<leader>e` | Open the Oil file explorer. |
+| `<leader>e` | Toggle the nvim-tree file explorer. |
 | `<leader>ff` | Find files with Telescope. |
 | `<leader>fg` | Search text across files with Telescope live grep. |
 | `<leader>fb` | List open buffers with Telescope. |
@@ -83,12 +83,17 @@ All keymaps are normal-mode mappings unless noted otherwise.
 | `:Lazy health` | Run lazy.nvim's health check. |
 | `:Lazy log` | Show the lazy.nvim log. |
 
-### File Explorer (Oil)
+### File Explorer (nvim-tree)
 
 | Command | Comment |
 | --- | --- |
-| `:Oil` | Open the Oil file explorer for the current directory. |
-| `:Oil <path>` | Open the Oil file explorer at a specific path. |
+| `:NvimTreeToggle` | Toggle the file tree. |
+| `:NvimTreeOpen` | Open the file tree. |
+| `:NvimTreeClose` | Close the file tree. |
+| `:NvimTreeFocus` | Focus the file tree. |
+| `:NvimTreeFindFile` | Reveal the current file in the tree. |
+| `:NvimTreeRefresh` | Refresh the tree contents. |
+| `:NvimTreeCollapse` | Collapse all open directories. |
 
 ### Search (Telescope)
 

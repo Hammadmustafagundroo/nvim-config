@@ -8,6 +8,7 @@ IDE.
 ## Features
 
 - Kanagawa Dragon color scheme
+- nvim-tree persistent file explorer
 - Oil.nvim file explorer
 - Telescope fuzzy finder and live grep
 - Treesitter syntax parsing and highlighting
@@ -75,6 +76,7 @@ nvim/
     │   └── myplugins.lua
     └── plugins/
         ├── colorscheme.lua
+        ├── filetree.lua
         ├── oil.lua
         ├── telescope.lua
         ├── treesitter.lua
@@ -96,6 +98,7 @@ to scan than nested categories.
 | `lua/config/autocmds.lua` | Briefly highlights yanked text. |
 | `lua/config/myplugins.lua` | Bootstraps lazy.nvim and imports `lua/plugins/`. |
 | `lua/plugins/colorscheme.lua` | Kanagawa Dragon theme. |
+| `lua/plugins/filetree.lua` | nvim-tree persistent file explorer. |
 | `lua/plugins/oil.lua` | Oil.nvim file explorer with devicons. |
 | `lua/plugins/telescope.lua` | Telescope with plenary.nvim. |
 | `lua/plugins/treesitter.lua` | Treesitter parser setup and highlighting. |
