@@ -10,6 +10,7 @@ IDE.
 - Kanagawa Dragon color scheme
 - nvim-tree persistent file explorer
 - bufferline buffer tabs
+- which-key keymap discovery popup
 - Telescope fuzzy finder and live grep
 - Treesitter syntax parsing and highlighting
 - Inline image rendering in Markdown and image files
@@ -85,7 +86,8 @@ nvim/
         ├── image.lua
         ├── telescope.lua
         ├── treesitter.lua
-        └── toggleterm.lua
+        ├── toggleterm.lua
+        └── whichkey.lua
 ```
 
 Plugin specifications live in `lua/plugins/`. Each file returns a lazy.nvim
@@ -109,6 +111,7 @@ to scan than nested categories.
 | `lua/plugins/telescope.lua` | Telescope with plenary.nvim. |
 | `lua/plugins/treesitter.lua` | Treesitter parser setup and highlighting. |
 | `lua/plugins/toggleterm.lua` | Floating terminal. |
+| `lua/plugins/whichkey.lua` | Keymap discovery popup with Find and Buffer groups. |
 
 ## Documentation
 

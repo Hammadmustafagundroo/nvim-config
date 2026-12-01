@@ -141,6 +141,15 @@ the tab order. A number with no matching tab does nothing. Use `<leader>fb`
 | `:TSUninstall <language>` | Remove a Treesitter parser. |
 | `:checkhealth nvim-treesitter` | Check parser, query, and CLI health. |
 
+### Keymap Discovery (which-key)
+
+| Command | Comment |
+| --- | --- |
+| `:checkhealth which-key` | Check which-key health. |
+
+Press `<leader>` and pause to list the mappings available under it. The
+`<leader>f` and `<leader>b` prefixes are labeled "Find" and "Buffer".
+
 ### Images (image.nvim)
 
 | Command | Comment |
@@ -164,6 +173,7 @@ directly; no keymap is required.
 | `tree-sitter` not found | Install the CLI with `brew install tree-sitter-cli`. |
 | No highlighting for a language | Install its parser with `:TSInstall <language>`. |
 | `fd` not found warning | Harmless when ripgrep is installed; Telescope uses ripgrep first. |
+| which-key popup does not appear | Press `<leader>` and pause briefly; the popup appears after a short delay. |
 | Images do not appear | Use a Kitty-graphics terminal (Ghostty, Kitty, or WezTerm) and install ImageMagick with `brew install imagemagick`. |
 | Markdown images do not render | Install the `markdown` and `markdown_inline` Treesitter parsers with `:TSInstall markdown markdown_inline`. |
 | Plugin versions changed unexpectedly | Automatic updates are disabled; check `:Lazy` and `lazy-lock.json`. |
