@@ -33,6 +33,8 @@ All keymaps are normal-mode mappings unless noted otherwise.
 | --- | --- |
 | `<leader>1` - `<leader>9` | Switch to buffer tab 1 through 9. |
 | `<leader>0` | Switch to buffer tab 10. |
+| `<leader>bn` | Switch to the next buffer. |
+| `<leader>bp` | Switch to the previous buffer. |
 | `<leader>bd` | Delete the current buffer. |
 
 Bufferline displays the same buffers as tabs, and the number mappings follow

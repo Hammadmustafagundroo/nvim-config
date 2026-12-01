@@ -42,6 +42,8 @@ map("n", "<leader>0", function()
     go_to_buffer_tab(10)
 end, { desc = "Go to buffer tab 10" })
 
+map("n", "<leader>bn", "<cmd>bnext<cr>", { desc = "Next buffer" })
+map("n", "<leader>bp", "<cmd>bprevious<cr>", { desc = "Previous buffer" })
 map("n", "<leader>bd", "<cmd>bdelete<cr>", { desc = "Delete buffer" })
 -- Window resizing
 map("n", "<C-Up>", "<cmd>resize +2<cr>", { desc = "Increase window height" })
