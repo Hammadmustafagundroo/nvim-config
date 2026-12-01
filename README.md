@@ -12,6 +12,7 @@ IDE.
 - bufferline buffer tabs
 - Telescope fuzzy finder and live grep
 - Treesitter syntax parsing and highlighting
+- Inline image rendering in Markdown and image files
 - ToggleTerm floating terminal
 - Explicit buffer and window management keymaps
 - Committed `lazy-lock.json` for reproducible plugin versions
@@ -23,6 +24,9 @@ IDE.
 - Tree-sitter CLI (`brew install tree-sitter-cli`)
 - A C compiler and `make` (for building Treesitter parsers)
 - ripgrep (`brew install ripgrep`) for Telescope live grep
+- ImageMagick (`brew install imagemagick`) for image rendering
+- A terminal that supports the Kitty graphics protocol (Ghostty, Kitty, or WezTerm)
+- Treesitter `markdown` and `markdown_inline` parsers for Markdown images
 - `fd` (optional; Telescope prefers ripgrep when available)
 
 The configuration is developed on macOS. On Linux, install a clipboard provider
@@ -51,7 +55,7 @@ such as `xclip` or `wl-clipboard` for the `unnamedplus` clipboard setting.
 4. Install the Treesitter parsers you use:
 
    ```vim
-   :TSInstall c cpp java javascript lua python
+   :TSInstall c cpp java javascript lua python markdown markdown_inline
    ```
 
 Plugin updates are manual. Follow the update workflow in
@@ -78,6 +82,7 @@ nvim/
         ├── bufferline.lua
         ├── colorscheme.lua
         ├── filetree.lua
+        ├── image.lua
         ├── telescope.lua
         ├── treesitter.lua
         └── toggleterm.lua
@@ -100,6 +105,7 @@ to scan than nested categories.
 | `lua/plugins/bufferline.lua` | Buffer tabs with a file-explorer offset. |
 | `lua/plugins/colorscheme.lua` | Kanagawa Dragon theme. |
 | `lua/plugins/filetree.lua` | nvim-tree persistent file explorer. |
+| `lua/plugins/image.lua` | Inline images in Markdown and image files via image.nvim. |
 | `lua/plugins/telescope.lua` | Telescope with plenary.nvim. |
 | `lua/plugins/treesitter.lua` | Treesitter parser setup and highlighting. |
 | `lua/plugins/toggleterm.lua` | Floating terminal. |

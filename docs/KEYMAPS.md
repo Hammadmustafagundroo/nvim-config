@@ -138,6 +138,15 @@ work with the tab bar.
 | `:TSUninstall <language>` | Remove a Treesitter parser. |
 | `:checkhealth nvim-treesitter` | Check parser, query, and CLI health. |
 
+### Images (image.nvim)
+
+| Command | Comment |
+| --- | --- |
+| `:ImageReport` | List the images rendered in the current buffer. |
+
+Images render automatically in Markdown files and when opening image files
+directly; no keymap is required.
+
 ### Diagnostics
 
 | Command | Comment |
@@ -152,4 +161,6 @@ work with the tab bar.
 | `tree-sitter` not found | Install the CLI with `brew install tree-sitter-cli`. |
 | No highlighting for a language | Install its parser with `:TSInstall <language>`. |
 | `fd` not found warning | Harmless when ripgrep is installed; Telescope uses ripgrep first. |
+| Images do not appear | Use a Kitty-graphics terminal (Ghostty, Kitty, or WezTerm) and install ImageMagick with `brew install imagemagick`. |
+| Markdown images do not render | Install the `markdown` and `markdown_inline` Treesitter parsers with `:TSInstall markdown markdown_inline`. |
 | Plugin versions changed unexpectedly | Automatic updates are disabled; check `:Lazy` and `lazy-lock.json`. |
