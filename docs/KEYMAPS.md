@@ -31,12 +31,13 @@ All keymaps are normal-mode mappings unless noted otherwise.
 
 | Key | Comment |
 | --- | --- |
-| `<leader>bn` | Switch to the next buffer. |
-| `<leader>bp` | Switch to the previous buffer. |
+| `<leader>1` - `<leader>9` | Switch to buffer tab 1 through 9. |
+| `<leader>0` | Switch to buffer tab 10. |
 | `<leader>bd` | Delete the current buffer. |
 
-Bufferline displays the same buffers as tabs; the mappings above continue to
-work with the tab bar.
+Bufferline displays the same buffers as tabs, and the number mappings follow
+the tab order. A number with no matching tab does nothing. Use `<leader>fb`
+(Telescope buffers) to reach tabs beyond the tenth.
 
 ### Windows
 

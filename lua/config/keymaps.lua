@@ -21,8 +21,27 @@ map("n", "<leader>fg", "<cmd>Telescope live_grep<cr>", { desc = "Search text" })
 map("n", "<leader>fb", "<cmd>Telescope buffers<cr>", { desc = "Find buffers" })
 map("n", "<leader>fh", "<cmd>Telescope help_tags<cr>", { desc = "Search help" })
 -- Buffer management
-map("n", "<leader>bn", "<cmd>bnext<cr>", { desc = "Next buffer" })
-map("n", "<leader>bp", "<cmd>bprevious<cr>", { desc = "Previous buffer" })
+local function go_to_buffer_tab(index)
+    local buffers = vim.tbl_filter(function(buf)
+        return vim.fn.buflisted(buf) == 1
+    end, vim.api.nvim_list_bufs())
+
+    local target = buffers[index]
+    if target then
+        vim.api.nvim_set_current_buf(target)
+    end
+end
+
+for i = 1, 9 do
+    map("n", "<leader>" .. i, function()
+        go_to_buffer_tab(i)
+    end, { desc = "Go to buffer tab " .. i })
+end
+
+map("n", "<leader>0", function()
+    go_to_buffer_tab(10)
+end, { desc = "Go to buffer tab 10" })
+
 map("n", "<leader>bd", "<cmd>bdelete<cr>", { desc = "Delete buffer" })
 -- Window resizing
 map("n", "<C-Up>", "<cmd>resize +2<cr>", { desc = "Increase window height" })
